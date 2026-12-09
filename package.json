@@ -1,0 +1,23 @@
+{
+  "name": "leap-second-timer-coherence-validator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cross-process lease, retry deadline, TLS session and audit coherence under slewing vs stepping clock adjustments, with deterministic SLO validation.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./src/*": "./src/*"
+  },
+  "scripts": {
+    "test": "node --test",
+    "validate": "node bin/validate.js",
+    "simulate": "node bin/simulate.js",
+    "benchmark": "node bin/benchmark.js",
+    "check": "bash scripts/run_checks.sh"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}
